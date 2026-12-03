@@ -1,0 +1,78 @@
+# Sample ARECT V2 -> WEBO V2 Pipeline Contract
+ARECT_HANDOFF:
+  verified_data:
+    shop_id: "himalayan-roast-demo"
+    brand_name: "Himalayan Roast & Bakery"
+    tagline: "Small-batch mountain coffee & wood-fired sourdough"
+    location: "Tapovan Main Road, Rishikesh, Uttarakhand 249192"
+    contact:
+      phone: "+91-00000-00000 [UNVERIFIED]"
+      whatsapp: "[OMIT]"
+      instagram: "https://instagram.com/himalayanroastdemo"
+    hours:
+      open_time: "08:00"
+      close_time: "22:00"
+      status_override: "auto"
+    catalog_sample:
+      - name: "Pour-Over Estate Single Origin"
+        category: "Coffee"
+        price: 220
+        variants: ["Hot", "Iced"]
+        is_veg: true
+      - name: "Walnut Jaggery Sourdough Toast"
+        category: "Bakery"
+        price: 260
+        variants: []
+        is_veg: true
+    asset_map:
+      favicon: "[ADMIN_UPLOAD_SLOT]"
+      logo: "[ADMIN_UPLOAD_SLOT]"
+      hero: "[ADMIN_UPLOAD_SLOT: split-frame 2000px WebP]"
+      side_photo: "[ADMIN_UPLOAD_SLOT: 1600px WebP]"
+      location_photo: "[ADMIN_UPLOAD_SLOT: 1600px WebP]"
+      footer_photo: "[ADMIN_UPLOAD_SLOT: framed showcase 2000px WebP]"
+      dish_photos: "[ADMIN_UPLOAD_SLOT: per-item 1200px WebP]"
+      gallery: "[ADMIN_UPLOAD_SLOT: 1600px WebP]"
+      video_embeds: "[ADMIN_JSONB: YouTube + Instagram Reels]"
+
+  flagged_discrepancies:
+    - "Phone number unverified across public listings; marked #admin-editable."
+    - "Google Maps shows closing at 22:00 while Instagram bio lists 21:30; defaulted to 22:00 and flagged for owner override in #admin."
+    hosting_target: "vercel_stack"
+    tier: "pro_db"
+
+  design_dna:
+    archetype: "Botanical Apothecary Ledger"
+    nav_placement: "centered crest + split links (top-only)"
+    font_display: "Playfair Display"
+    font_body: "DM Sans"
+    type_scale_ratio: "3.5x"
+    color_ground: "#F6F1E7"   # 70% Warm Parchment
+    color_surface: "#EAE0CF"  # 25% Stone Linen
+    color_ink: "#1E1B18"      # Deep Espresso Ink (>= 12:1 contrast)
+    color_accent: "#9E3B24"   # 5% Terracotta Roast
+    border_radius: "12px cards / 999px filter pills"
+    rotation_rule: "rotate(-1.5deg) stamp badges only; 0deg body text; prefers-reduced-motion safe"
+    surface_pattern: "subtle pure-CSS radial paper grain"
+    section_order:
+      - "Hero Split-Frame"
+      - "Interactive Menu Ledger (Sticky Filter Pills + Quick-View Sheet)"
+      - "YouTube & IG Reels Showcase"
+      - "Roastery Story & Framed Side Photo"
+      - "Gallery Strip"
+      - "Visit Us (Lazy Google Maps Iframe + Copy Address)"
+    transition_style: "layered rounded bands with non-colliding sticky offsets"
+    motion_rule: "GPU-composited transform/opacity reveals, zero layout thrash"
+
+  signature_utility:
+    primary_actions:
+      - "Filter menu by category & veg/non-veg"
+      - "Tap any item for dish quick-view bottom sheet (mobile) / modal (desktop)"
+      - "Copy address & open Google Maps directions"
+    admin_modules:
+      - "Settings & Section Visibility Toggles (media_slots.sections_visibility)"
+      - "Menu & Per-Dish Photo Uploader + 1-Click Seed"
+      - "Brand Media Slots (favicon/logo/hero/side/location/footer)"
+      - "YouTube + Instagram Reels Embed Manager"
+      - "Gallery Manager"
+    map_embed_query: "Tapovan Main Road, Rishikesh, Uttarakhand"

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background & Subtle Grid -->
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)" opacity="0.45"/>
+
+  <!-- Top Tag Pill -->
+  <rect x="80" y="64" width="335" height="36" rx="18" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <text x="247" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="#38BDF8" text-anchor="middle" letter-spacing="1.5">AI AGENT SKILL PIPELINE • V2</text>
+
+  <!-- Main Title -->
+  <text x="80" y="176" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="68" font-weight="800" fill="#F8FAFC" letter-spacing="-1.5">ARECT + WEBO</text>
+  <text x="80" y="226" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="400" fill="#94A3B8">Anti-Template, Zero-Hallucination Web Engineering Pipeline</text>
+
+  <!-- Pipeline Flow Cards -->
+  <!-- Card 1: Raw Input -->
+  <rect x="80" y="286" width="270" height="220" rx="18" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="108" y="328" font-family="ui-monospace, monospace" font-size="13" fill="#94A3B8" letter-spacing="1">01 / RAW INPUT</text>
+  <text x="108" y="366" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">Messy Business Data</text>
+  <text x="108" y="404" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Menu photos &amp; PDFs</text>
+  <text x="108" y="432" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Maps / Zomato / IG</text>
+  <text x="108" y="460" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Conflicting hours</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 366 396 L 418 396" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="418,388 434,396 418,404" fill="#38BDF8"/>
+
+  <!-- Card 2: ARECT V2 -->
+  <rect x="448" y="286" width="330" height="220" rx="18" fill="#0F172A" stroke="url(#accent1)" stroke-width="2"/>
+  <text x="476" y="328" font-family="ui-monospace, monospace" font-size="13" fill="#38BDF8" letter-spacing="1">02 / ARCHITECT (@ARECT)</text>
+  <text x="476" y="366" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">Audit + Design DNA</text>
+  <text x="476" y="404" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Zero-hallucination manifest</text>
+  <text x="476" y="432" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• 7-Axis non-repeating design</text>
+  <text x="476" y="460" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Structured ARECT_HANDOFF</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 794 396 L 846 396" stroke="#34D399" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="846,388 862,396 846,404" fill="#34D399"/>
+
+  <!-- Card 3: WEBO V2 -->
+  <rect x="876" y="286" width="324" height="220" rx="18" fill="#0F172A" stroke="url(#accent2)" stroke-width="2"/>
+  <text x="904" y="328" font-family="ui-monospace, monospace" font-size="13" fill="#34D399" letter-spacing="1">03 / ENGINEER (@WEBO)</text>
+  <text x="904" y="366" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">Production Ship</text>
+  <text x="904" y="404" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Vercel + Supabase v3.1</text>
+  <text x="904" y="432" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Hostinger PHP 8.3 + MySQL</text>
+  <text x="904" y="460" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Built-in #admin control suite</text>
+
+  <!-- Footer Strip -->
+  <text x="80" y="576" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">github.com/your-username/arect-webo</text>
+  <text x="1200" y="576" font-family="ui-monospace, monospace" font-size="15" fill="#94A3B8" text-anchor="end">Built by Ankit • MIT License</text>
+</svg>
