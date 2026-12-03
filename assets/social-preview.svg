@@ -64,6 +64,6 @@
   <text x="904" y="460" font-family="system-ui, sans-serif" font-size="16" fill="#CBD5E1">• Built-in #admin control suite</text>
 
   <!-- Footer Strip -->
-  <text x="80" y="576" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">github.com/your-username/arect-webo</text>
+  <text x="80" y="576" font-family="ui-monospace, monospace" font-size="15" fill="#64748B">github.com/ankk11t/arect-webo</text>
   <text x="1200" y="576" font-family="ui-monospace, monospace" font-size="15" fill="#94A3B8" text-anchor="end">Built by Ankit • MIT License</text>
 </svg>
